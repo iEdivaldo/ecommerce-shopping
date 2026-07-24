@@ -1,0 +1,57 @@
+* {
+    margin: 0;
+    font-family: Arial, Arial, Helvetica, sans-serif;
+    background-color: darkgrey;
+}
+
+.container {
+    width: 90%;
+    max-width: 1000px;
+    margin: 40px auto;
+}
+
+.menu {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    margin: 30px 0;
+}
+
+.menu a {
+    text-decoration: none;
+    background: #333;
+    color: white;
+    padding: 12px 22px;
+    border-radius: 6px;
+    transition: .3s;
+}
+
+.menu a:hover {
+    background: #555;
+}
+
+.menu p {
+    padding: 12px 4px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+}
+
+th, td {
+    border: 1px solid #ccc;
+    padding: 12px;
+    text-align: center;
+    font-weight: bold;
+}
+
+th {
+    background: #333;
+    color: white;
+}
+
+tr:nth-child(even) { /* Alterna a cor de fundo das linhas pares */
+    background: #f2f2f2;
+}
