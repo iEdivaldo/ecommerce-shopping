@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Admin Dashboard</title>
+
+    <link rel="stylesheet" href="/css/admin.css">
+</head>
+<body>
+    <div class="container">
+
+        <div class="menu-nav">
+            <p><b>Admin Set Site Name</b></p>
+
+            <a href="/">Back to Dashboard</a>
+        </div>
+
+        <form class="form" method="post" action="/adminSetsiteName">
+            <div class="form-control">
+                <label for="siteName">Site Name:</label>
+                <input type="text" id="siteName" name="siteName" minlength="4" maxlength="30" required>
+            </div>
+            <br>
+            <div class="form-control-button">
+                <button type="button" onclick="window.location.href='/'">Cancel</button>
+                <button type="submit">Set Site Name</button>
+            </div>
+        </form>
+
+    </div>
+</body>
+</html>

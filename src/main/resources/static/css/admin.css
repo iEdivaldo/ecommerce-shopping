@@ -10,6 +10,13 @@
     margin: 40px auto;
 }
 
+.menu-nav {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    margin: 30px auto;
+}
+
 .menu {
     display: flex;
     gap: 15px;
@@ -54,4 +61,61 @@ th {
 
 tr:nth-child(even) { /* Alterna a cor de fundo das linhas pares */
     background: #f2f2f2;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.form-control {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 10px; 
+}
+
+.form-control input {
+    flex: 1; 
+}
+
+label {
+    white-space: nowrap; /* impedirá o texto de quebrar linha*/
+    font-weight: bold;
+}
+
+input {
+    padding: 10px;
+    border: 1px solid #333;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+.form-control-button {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+}
+
+button:first-of-type {
+    background: #fc0000;
+}
+
+button:first-of-type:hover {
+    background: #dd6b6b;
+}
+
+button {
+    padding: 10px;
+    background: #333;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #555;
 }

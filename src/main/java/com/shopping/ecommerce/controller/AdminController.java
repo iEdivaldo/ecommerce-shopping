@@ -10,4 +10,9 @@ public class AdminController {
     public String dashboard() {
         return "admin-dashboard";
     }
+
+    @GetMapping("/adminSetsiteName")
+    public String adminSetsiteName() {
+        return "admin-set-name";
+    }
 }
